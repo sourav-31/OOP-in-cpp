@@ -4,7 +4,7 @@ class Complex{
     int a,b;
     public:
     Complex(){
-        a=10;
+        a=20;
         b=2;
     }
 
